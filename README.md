@@ -4,6 +4,17 @@ This project explores **120 years of Olympic history** through **Exploratory Dat
 
 ---
 
+## Project retrospective
+
+**Problem.** Event-level data across decades is difficult to compare fairly.
+
+**Engineering decision & trade-off.** Group participation and demographics by year, sport and country while considering missing fields.
+
+**What changed / evidence.** Documented EDA reveals participation changes and variation across sports; rows are athlete-event observations.
+
+**What I would do differently today.** Distinguish unique athletes from event rows and team medals; normalize denominators and report missingness.
+
+
 ## 📂 Dataset Overview
 
 The dataset contains records of over 270,000 athletes who participated in the Olympic Games. Each row represents an athlete’s participation in a specific event.
